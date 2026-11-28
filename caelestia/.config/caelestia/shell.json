@@ -43,7 +43,8 @@
         "audioIncrement": 0.05,
         "brightnessIncrement": 0.05,
         "defaultPlayer": "Strawberry",
-        "maxVolume": 1.5
+        "maxVolume": 1.5,
+        "clockFormat": "TwentyFourHour"
     },
     "sidebar": {
         "enabled": true
